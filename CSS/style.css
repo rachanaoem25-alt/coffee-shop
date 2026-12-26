@@ -1,0 +1,364 @@
+/* Rachana Cafe . colours in one place */
+:root {
+  --ink: #2b1d16;
+  --brand: #3b2314;
+  --brand-light: #7a4320;
+  --accent: #2f7d5b;
+  --accent-soft: #e3f1ea;
+  --gold: #f2c98a;
+  --bg: #fbf6ee;
+  --surface: #ffffff;
+  --line: #ecdfcc;
+  --muted: #7a6656;
+  --shadow: 0 8px 24px rgba(59, 35, 20,0.1);
+  --shadow-lift: 0 16px 32px rgba(59, 35, 20, 0.18);
+  --focus: 0 0 0 4px rgba(47, 125, 91,0.25);
+}
+/* Base style */
+* {
+    box-sizing: border-box;
+}
+ body {
+    margin: 0;
+    max-width: 100%;
+    overflow-x: hidden;
+    font-family: "kantumruy Pro" , sans-serif;
+    line-height: 1.7;
+    color: var(--ink);
+    background: var(--bg);
+ }
+ h1,
+ h2 {
+    line-height: 1.4;
+    color: var(--brand);
+ }
+ a {
+    color: var(--accent);
+ }
+ main {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 24px 16px 48px;
+ }
+ img,
+ video {
+   max-width: 100%;
+   height: auto;
+ }
+ iframe {
+   width: 100%;
+   border-radius: 16px;
+ }
+ .order-form {
+   max-width: 900px;
+   padding: 24px;
+   background: #ffffff;
+   border-radius: 16px;
+   box-shadow: var(--shadow);
+   accent-color: var(--accent);
+ }
+ .order-form label {
+   font-weight: 600;
+ }
+ .order-form p > input,
+ .order-form select,
+ .order-form textarea {
+   display: block;
+   width: 100%;
+   min-height: 48px;
+   margin-top: 4px;
+   padding: 10px 14px;
+   border: 1px solid #ecdfcc;
+   border-radius: 12px;
+   background: var(--bg);
+   font: inherit;
+   transition: border-color 0.3s, box-shadow 0.3s;
+ }
+ .order-form p > input:focus,
+ .order-form select:focus,
+ .order-form textarea:focus{
+  outline: none;
+  border-color: var(--accent);
+  box-shadow: var(--focus);
+ }
+ .order-form fieldset {
+   display: flex;
+   flex-wrap: wrap;
+   gap: 8px;
+   margin: 16px 0;
+   border: 1px solid #ecdfcc;
+   border-radius: 12px;
+ }
+ .order-form fieldset label {
+   display: flex;
+   align-items: center;
+   gap: 6px;
+   min-height: 44px;
+   padding: 0 16px;
+   border-radius: 1px solid var(--line);
+   background: #fbf6ee;
+   font-weight: 400;
+ }
+.order-form button {
+   width: 100%;
+   min-height: 52px;
+   border: 0;
+   border-radius: 999px;
+   background: var(--accent);
+   color: var(--surface);
+   font: inherit;
+   font-weight: 700;
+   cursor: pointer;
+   transition: background 0.3s, transform 0.1s;
+}
+.order-form button:hover {
+  background: var(--brand);
+}
+.order-form button:active {
+  transform: scale(0.97);
+}
+ @media (min-width: 700px) {
+  main {
+   padding: 32px 32px 64px;
+  }
+ }
+ /* Animations */
+ @keyframes fade-up {
+  from {
+    opacity: 0;
+    transform: translateY(24px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+ }
+ .hero {
+  animation: fade-up 0.8s ease-out;
+ }
+ @media (prefers-reduced-motion: reduce) {
+  . {
+    animation: none !important;
+    transition: none !important;
+  }
+ }
+ /* Utility Bar: Login & Cart */
+.rc-utility-bar {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px 16px;
+    max-width: 1100px;
+    margin: 12px auto 0;
+    padding: 10px 18px;
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: 999px;
+    box-shadow: var(--shadow);
+}
+
+.rc-user-box {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px;
+}
+
+.rc-user-badge {
+    font-size: 0.92rem;
+    color: var(--brand);
+}
+
+.rc-cart-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 6px 14px;
+    border-radius: 999px;
+    background: var(--brand);
+    color: var(--bg);
+    font-weight: 700;
+    text-decoration: none;
+    font-size: 0.92rem;
+}
+
+.rc-cart-link:hover {
+    background: var(--brand-light);
+}
+
+.rc-btn-small {
+    padding: 6px 14px;
+    border: 1px solid var(--brand);
+    border-radius: 999px;
+    background: var(--brand);
+    color: var(--bg);
+    font: inherit;
+    font-size: 0.88rem;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.rc-btn-small:hover {
+    background: var(--brand-light);
+}
+
+.rc-btn-outline {
+    background: transparent;
+    color: var(--brand);
+}
+
+.rc-btn-outline:hover {
+    background: var(--bg);
+}
+
+/* Add to Cart button on Menu cards */
+.rc-add-btn {
+    margin-top: auto;
+    width: 100%;
+    padding: 8px 12px;
+    border: 0;
+    border-radius: 999px;
+    background: var(--accent);
+    color: var(--surface);
+    font: inherit;
+    font-size: 0.9rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.25s, transform 0.15s;
+}
+
+.rc-add-btn:hover {
+    background: var(--brand);
+}
+
+.rc-add-btn:active {
+    transform: scale(0.97);
+}
+
+/* Order Page Live Total, Cart List & Receipt */
+.rc-live-total {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 8px;
+    margin: 16px 0;
+    padding: 14px 18px;
+    border-radius: 14px;
+    background: var(--accent-soft);
+    color: var(--brand);
+}
+
+.rc-order-cart,
+.rc-receipt {
+    margin-top: 24px;
+    padding: 20px 24px;
+    border-radius: 16px;
+    background: var(--surface);
+    border: 1px solid var(--line);
+    box-shadow: var(--shadow);
+}
+
+.rc-cart-list {
+    list-style: none;
+    padding: 0;
+    margin: 12px 0;
+}
+
+.rc-cart-list li {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    padding: 8px 0;
+    border-bottom: 1px solid var(--line);
+}
+
+.rc-cart-footer {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    margin-top: 12px;
+}
+
+.rc-receipt:empty {
+    display: none;
+}
+
+.rc-grand-total {
+    font-size: 1.15rem;
+    color: var(--accent);
+    font-weight: 700;
+}
+
+/* Login Modal */
+.rc-modal-backdrop {
+    position: fixed;
+    inset: 0;
+    z-index: 50;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 16px;
+    background: rgba(43, 29, 22, 0.55);
+}
+
+.rc-modal-card {
+    width: 100%;
+    max-width: 420px;
+    padding: 24px;
+    border-radius: 20px;
+    background: var(--surface);
+    box-shadow: var(--shadow-lift);
+}
+
+.rc-modal-card h3 {
+    margin: 0 0 8px;
+    color: var(--brand);
+}
+
+.rc-modal-card label {
+    display: block;
+    margin: 12px 0 6px;
+    font-weight: 600;
+}
+
+.rc-modal-card input {
+    width: 100%;
+    padding: 10px 12px;
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    font: inherit;
+}
+
+.rc-modal-actions {
+    display: flex;
+    gap: 10px;
+    margin-top: 18px;
+}
+
+/* Toast Notification */
+.rc-toast {
+    position: fixed;
+    right: 20px;
+    bottom: 20px;
+    z-index: 60;
+    padding: 12px 18px;
+    border-radius: 999px;
+    background: var(--brand);
+    color: var(--bg);
+    font-weight: 600;
+    box-shadow: var(--shadow-lift);
+    opacity: 0;
+    transform: translateY(16px);
+    pointer-events: none;
+    transition: opacity 0.25s, transform 0.25s;
+}
+
+.rc-toast.show {
+    opacity: 1;
+    transform: translateY(0);
+}

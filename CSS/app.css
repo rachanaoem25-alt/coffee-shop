@@ -1,0 +1,124 @@
+/* app.css - រចនាបថសម្រាប់មុខងារ JavaScript (កន្ត្រក, login, toast...) */
+
+.rc-tools { display: flex; gap: 8px; align-items: center; }
+.rc-btn {
+  padding: 8px 16px; border: 1px solid var(--line); border-radius: 999px;
+  background: var(--surface); color: var(--brand);
+  font: inherit; font-weight: 600; cursor: pointer; transition: background .3s;
+}
+.rc-btn:hover { background: var(--line); }
+.rc-cart-btn { background: var(--brand); color: var(--bg); border-color: var(--brand); }
+.rc-cart-btn:hover { background: var(--brand-light); }
+#rc-count {
+  display: inline-block; min-width: 22px; padding: 0 6px; border-radius: 999px;
+  background: var(--gold); color: var(--brand); text-align: center; font-size: .85rem;
+}
+.rc-bump { animation: rc-bump .35s; }
+@keyframes rc-bump { 50% { transform: scale(1.4); } }
+
+/* ប៊ូតុងបន្ថែមលើ Menu */
+.rc-add {
+  width: 100%; padding: 10px; border: 0; border-radius: 999px;
+  background: var(--accent); color: #fff; font: inherit; font-weight: 700;
+  cursor: pointer; transition: background .3s, transform .1s;
+}
+.rc-add:hover { background: var(--brand); }
+.rc-add:active { transform: scale(.97); }
+
+/* Overlay + Modal */
+.rc-overlay {
+  position: fixed; inset: 0; z-index: 1000; display: flex;
+  align-items: center; justify-content: center; padding: 16px;
+  background: rgba(43, 29, 22, .55);
+}
+.rc-modal {
+  position: relative; width: 100%; max-width: 420px; max-height: 90vh; overflow: auto;
+  padding: 24px; border-radius: 20px; background: var(--surface);
+  box-shadow: var(--shadow-lift); animation: fade-up .3s ease-out;
+}
+.rc-modal h3, .rc-cart h3 { margin: 0 0 12px; color: var(--brand); }
+.rc-x {
+  position: absolute; top: 12px; right: 14px; border: 0; background: none;
+  font-size: 1.2rem; cursor: pointer; color: var(--muted);
+}
+.rc-form label { display: block; margin-bottom: 12px; font-weight: 600; }
+.rc-form input {
+  display: block; width: 100%; margin-top: 4px; padding: 10px 14px;
+  border: 1px solid var(--line); border-radius: 12px; background: var(--bg); font: inherit;
+}
+.rc-form input:focus { outline: none; border-color: var(--accent); box-shadow: var(--focus); }
+.rc-error { min-height: 1.4em; margin: 0 0 8px; color: #c0392b; font-size: .9rem; }
+.rc-primary {
+  display: block; width: 100%; margin-top: 8px; padding: 12px; border: 0;
+  border-radius: 999px; background: var(--accent); color: #fff;
+  font: inherit; font-weight: 700; cursor: pointer; transition: background .3s;
+}
+.rc-primary:hover { background: var(--brand); }
+.rc-link {
+  display: block; width: 100%; margin-top: 8px; border: 0; background: none;
+  color: var(--muted); font: inherit; cursor: pointer; text-decoration: underline;
+}
+.rc-switch { margin: 12px 0 0; text-align: center; }
+.rc-order { padding: 10px 0; border-bottom: 1px solid var(--line); }
+
+/* កន្ត្រក (ចេញពីខាងស្ដាំ) */
+.rc-cart-overlay { justify-content: flex-end; padding: 0; visibility: hidden; opacity: 0; transition: opacity .3s, visibility .3s; }
+.rc-cart-overlay.rc-open { visibility: visible; opacity: 1; }
+.rc-cart {
+  display: flex; flex-direction: column; width: 100%; max-width: 400px; height: 100%;
+  padding: 20px; background: var(--surface); transform: translateX(100%); transition: transform .3s;
+}
+.rc-cart-overlay.rc-open .rc-cart { transform: none; }
+.rc-cart-head { position: relative; }
+.rc-cart .rc-x { top: 0; right: 0; }
+#rc-cart-body { flex: 1; overflow: auto; }
+.rc-empty { padding: 32px 0; text-align: center; color: var(--muted); }
+.rc-item {
+  display: flex; align-items: center; gap: 10px; padding: 10px 0;
+  border-bottom: 1px solid var(--line);
+}
+.rc-item img { width: 56px; height: 56px; object-fit: cover; border-radius: 10px; }
+.rc-item-info { flex: 1; display: flex; flex-direction: column; line-height: 1.4; }
+.rc-item-info small { color: var(--muted); }
+.rc-qty { display: flex; align-items: center; gap: 6px; }
+.rc-qty button {
+  width: 28px; height: 28px; border: 1px solid var(--line); border-radius: 50%;
+  background: var(--bg); cursor: pointer; font-size: 1rem;
+}
+.rc-del { border: 0; background: none; cursor: pointer; font-size: 1.1rem; }
+.rc-cart-foot { padding-top: 12px; border-top: 2px solid var(--line); }
+.rc-total { display: flex; justify-content: space-between; font-size: 1.05rem; }
+
+/* Toast */
+#rc-toasts {
+  position: fixed; left: 50%; bottom: 24px; z-index: 2000; display: flex;
+  flex-direction: column; gap: 8px; transform: translateX(-50%); align-items: center;
+}
+.rc-toast {
+  padding: 10px 20px; border-radius: 999px; background: var(--brand); color: var(--bg);
+  box-shadow: var(--shadow-lift); animation: fade-up .3s ease-out; transition: opacity .5s;
+}
+.rc-toast.rc-out { opacity: 0; }
+
+/* ស្ថានភាពហាង + តម្លៃសរុបលើ form */
+.rc-status { margin-top: 8px; font-weight: 700; }
+.rc-on { color: var(--accent); }
+.rc-off { color: #c0392b; }
+.rc-live-total { font-size: 1.1rem; }
+
+/* Scroll reveal */
+.rc-reveal { opacity: 0; transform: translateY(24px); transition: opacity .6s, transform .6s; }
+.rc-reveal.rc-show { opacity: 1; transform: none; }
+
+/* ប៊ូតុងឡើងលើ */
+#rc-top {
+  position: fixed; right: 18px; bottom: 18px; z-index: 900; width: 46px; height: 46px;
+  border: 0; border-radius: 50%; background: var(--brand); color: var(--bg);
+  font-size: 1.3rem; cursor: pointer; opacity: 0; pointer-events: none; transition: opacity .3s;
+}
+#rc-top.rc-show { opacity: 1; pointer-events: auto; }
+
+@media (prefers-reduced-motion: reduce) {
+  .rc-reveal { opacity: 1; transform: none; transition: none; }
+  .rc-modal, .rc-toast, .rc-bump { animation: none; }
+}
