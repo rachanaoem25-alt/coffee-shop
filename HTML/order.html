@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="km">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>កម្មង់ . Rachana Cafe</title>
+    <meta name="description" content="កម្មង់កាហ្វេពី Rachana Cafe មុន ហើយមកយកតាមម៉ោងដែលអ្នកចង់បាន">
+    <link rel="icon" href="../images/github.png">
+    <meta property="og:title" content="Rachana Cafe . ហាងកាហ្វេ រចនា">
+    <meta property="og:description" content="ហាងកាហ្វេខ្មែរនៅភ្នំពេញ">
+    <meta property="og:image" content="images/shop.jpg">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Kantumruy+Pro:wght@400;600;700&display=swap">
+    <link rel="stylesheet" href="../CSS/style.css">
+    <link rel="stylesheet" href="../CSS/nav.css">
+    <link rel="stylesheet" href="../CSS/layout.css">
+    <link rel="stylesheet" href="../CSS/app.css">
+    <script src="../JavaScript/app.js" defer></script>
+</head>
+<body>
+    <header class="site-header">
+        <img src="../images/logo-coffee.jpg.jpg" alt="Rachana Cafe logo" width="64" height="64">
+        <nav class="nav">
+            <ul>
+                <li><a href="index.html">ទំព័រដើម</a></li>
+                <li><a href="menu.html">Menu</a></li>
+                <li><a href="order.html" class="active">កម្មង់</a></li>
+                <li><a href="about.html">អំពីយើង</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <h1>កម្មង់មុន មកយកពេលក្រោយ</h1>
+        <form action="order.html" method="get">
+            <p>
+                <label for="name">ឈ្មោះ</label>
+                <input type="text" id="name" name="name">
+            </p>
+            <p>
+                <label for="phone">លេខទូរស័ព្ទ</label>
+                <input type="tel" id="phone" name="phone" placeholder="012345678" pattern="0[0-9]{7,8}" required>
+            </p>
+            <div>
+                <p>
+                    <label for="drink">ភេសជ្ជៈ</label>
+                    <select id="drink" name="drink">
+                        <option value="GenZ-Latte">GenZ Latte . $1.50</option>
+                        <option value="Iced-Latte">Iced Latte . $1.50</option>
+                        <option value="Iced-Coffee">Iced Coffee . $1.50</option>
+                        <option value="Matcha-Latte">Matcha Latte . $1.75</option>
+                        <option value="Strawberry-Matcha">Strawberry Matcha . $2.00</option>
+                        <option value="Passion-Milk">Passion Milk . $1.75</option>
+                        <option value="Cocount-Coffee">Cocount Coffee . $2.00</option>
+                        <option value="Cocount-Milk-Green-Tea">Cocount Milk Green Tea . $2.00</option>
+                        <option value="Cocount-Butterfly-Tea">Cocount Butterfly Tea . $2.00</option>
+                        <option value="Hot-Americano">Hot Americano . $1.50</option>
+                        <option value="Hot-Espresso">Hot Espresso . $1.50</option>
+                        <option value="Hot-Cappuccino">Hot Cappuccino . $1.50</option>
+                        <option value="Hot-Latte">Hot Latte . $1.50</option>
+                        <option value="Hot-Mocha">Hot Mocha . $1.50</option>
+                        <option value="សូដាផាសសិន">សូដាផាសសិន . $1.75</option>
+                        <option value="សូដាប្លូប៊ររី">សូដាប្លូប៊ររី . $1.75</option>
+                        <option value="សូដាដូង">សូដាដូង . $1.75</option>
+                        <option value="សូដាគីវី">សូដាគីវី . $1.75</option>
+                        <option value="សូដាក្រូច">សូដាក្រូច . $1.75</option>
+                        <option value="តែបៃតងទឹកដោះគោ">តែបៃតងទឹកដោះគោ . $1.50</option>
+                        <option value="តែក្រហមទឹកដោះគោ">តែក្រហមទឹកដោះគោ . $1.50</option>
+                        <option value="តែបៃតងក្រូចឆ្មា">តែបៃតងក្រូចឆ្មា . $1.50</option>
+                        <option value="តែបៃតងដំឡូងស្វាយ">តែបៃតងដំឡូងស្វាយ . $1.50</option>
+                        <option value="តែមេអំបៅដំឡូងស្វាយ">តែមេអំបៅ . $1.50</option>
+                        <option value="តែក្រហមក្រូចឆ្មា">តែក្រហមក្រូចឆ្មា . $1.50</option>
+                        <option value="តែមេអំបៅ">តែមេអំបៅ . $1.50</option>
+                        <option value="តែទឹកឃ្មុំ">តែទឹកឃ្មុំ . $1.50</option>
+                        <option value="កាហ្វេក្រឡុក">កាហ្វេក្រឡុក . $2.00</option>
+                        <option value="សូកូឡាក្រឡុក">សូកូឡាក្រឡុក . $2.00</option>
+                        <option value="ផាសសិនក្រឡុក">ផាសសិនក្រឡុក . $2.00</option>
+                        <option value="ដូងក្រឡុក"> ដូងក្រឡុក. $2.00</option>
+                        <option value="ស្រ្ដប៊ឺរីក្រឡុក">ស្រ្ដប៊ឺរីក្រឡុក . $2.00</option>
+                        <option value="ត្រាវក្រឡុក">ត្រាវក្រឡុក . $2.00</option>
+
+                    </select>
+                </p>
+            </div>
+            <fieldset>
+                <legend>ទំហំ</legend>
+                <label><input type="radio" name="size" value="small">តូច</label>
+                <label><input type="radio" name="size" value="medium" checked>មធ្យម</label>
+                <label><input type="radio" name="size" value="big">ធំ</label>
+            </fieldset>
+            <fieldset>
+                <legend>កម្រិតស្ករ</legend>
+                <label><input type="radio" name="sugar" value="0">0%</label>
+                <label><input type="radio" name="sugar" value="25">25%</label>
+                <label><input type="radio" name="sugar" value="50" checked>50%</label>
+                <label><input type="radio" name="sugar" value="75">75%</label>
+                <label><input type="radio" name="sugar" value="100">100%</label>
+            </fieldset>
+            <p>
+                <label><input type="checkbox" name="ice" checked>ដាក់ទឹកកក</label>
+            </p>
+            <p>
+                <label for="qty">ចំនួន</label>
+                <input type="number" id="qty" name="qty" min="1" max="20" value="1">
+            </p>
+            <p>
+                <label for="time">ម៉ោងមកយក</label>
+                <input type="time" id="time" name="time" min="06:30" max="21:00">
+            </p>
+            <p>
+                <label for="note">ចំណាំ</label>
+                <textarea id="note" name="note" rows="3" placeholder="ឧ. ទឹកដោះគោតិច"></textarea>
+            </p>
+            <button type="submit">ផ្ញើការកម្មង់</button>
+        </form>
+    </main>
+
+    <footer class="site-footer">
+        <p>&copy; 2026 Rachana Cafe . ផ្លូវ ២៧១ ភ្នំពេញ</p>
+        <p>ទូរស័ព្ទ: <a href="tel:+855966984487">096 698 4487</a></p>
+    </footer>
+</body>
+</html>
